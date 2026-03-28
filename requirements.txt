@@ -1,0 +1,21 @@
+# Data Engineering & Analytics Pipeline
+pandas
+numpy
+
+# Database
+psycopg2-binary
+sqlalchemy
+
+# API & Web
+requests
+
+# AI & LLM (Groq + HuggingFace)
+groq
+transformers
+torch
+
+# Web Interface
+streamlit
+
+# Utilities
+python-dotenv

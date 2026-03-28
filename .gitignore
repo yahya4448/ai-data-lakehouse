@@ -1,0 +1,263 @@
+# ==========================================
+# Python & Virtual Environments
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+.venv-1/
+.venv-old/
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+.env
+.env.local
+.env.*.local
+.env.prod
+.env.dev
+*.env
+
+# ==========================================
+# IDE & Editor
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# OS Files
+# ==========================================
+.DS_Store
+Thumbs.db
+*.tmp
+
+# ==========================================
+# Database & Cache
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# ==========================================
+# Project-specific
+# ==========================================
+__pycache__/
+*.pyc
+.streamlit/
+.cache/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+*.iml
+*.iws
+*.ipr
+.classpath
+.c9/
+*.launch
+.tern-port
+.vscode-test
+.history/
+
+# ==========================================
+# Database & Data
+# ==========================================
+postgres_data/
+*.db
+*.sqlite
+*.sqlite3
+data_warehouse/data/
+data_ingestion/processed/
+
+# ==========================================
+# Logs & Temporary Files
+# ==========================================
+*.log
+*.logs
+*-debug.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+.~*
+
+# ==========================================
+# Docker
+# ==========================================
+docker.env
+docker-compose.override.yml
+.dockerignore
+
+# ==========================================
+# Streamlit
+# ==========================================
+.streamlit/
+*.streamlit.cache/
+
+# ==========================================
+# OS Specific
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+:2tails
+
+# ==========================================
+# Project Specific
+# ==========================================
+# Large CSV files (optional - uncomment if you want to ignore)
+# *.csv
+# data_ingestion/raw_data/*.csv
+
+# Cache directories
+.cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# ==========================================
+# IDE Settings (OS X)
+# ==========================================
+.AppleDouble
+.LSOverride
+
+# ==========================================
+# Node (if using any Node tools)
+# ==========================================
+node_modules/
+npm-debug.log
+yarn.lock
+
+# ==========================================
+# Common Development Files
+# ==========================================
+.vscode/launch.json
+.vscode/settings.json
+.vscode/extensions.json
+
+# ==========================================
+# Windows
+# ==========================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==========================================
+# MacOS
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ==========================================
+# Linux
+# ==========================================
+*~
+.~*
+
+# ==========================================
+# Archives
+# ==========================================
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ==========================================
+# IDE Workspace
+# ==========================================
+.workspace
+.vscode-st3
+.vscode-st3/
+.vscode/
+.idea/
+
+# ==========================================
+# Dependencies Lock Files (optional)
+# ==========================================
+# Uncomment if you want to lock exact versions
+# poetry.lock
+# Pipfile.lock
+
+# ==========================================
+# Test Coverage
+# ==========================================
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+htmlcov/
+
+# ==========================================
+# mypy
+# ==========================================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ==========================================
+# Environments
+# ==========================================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+docs 
